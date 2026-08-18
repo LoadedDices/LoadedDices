@@ -2,7 +2,6 @@
 - 👀 I’m interested in Product Analytics and Semiotic aplication to it
 - 🌱 I’m currently learning Python + pandas (with a splash of SQL)
 - 📫 How to reach me @LoadedDice on telegram
-- 😄 Pronouns: she/her, he/him
 - ⚡ Fun fact: currently a librarian 
 
 <!---
